@@ -1,0 +1,203 @@
+[INFO] [launch]: All log files can be found below /home/sarath/.ros/log/2026-12-12-12-16-28-604398-BOOK-6EIT66B9M4-14112
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [14118]
+[INFO] [robot_state_publisher-2]: process started with pid [14119]
+[INFO] [parameter_bridge-3]: process started with pid [14120]
+[INFO] [controller_watchdog.py-4]: process started with pid [14121]
+[robot_state_publisher-2] [INFO] [1797077789.500242495] [robot_state_publisher]: Robot initialized
+[gazebo-1] [INFO] [1797077790.316695851] [gz_ros_control]: [gz_ros2_control] Fixed joint ['world_to_left_base'] (Entity='92') is skipped.
+[gazebo-1] [INFO] [1797077790.317027908] [gz_ros_control]: [gz_ros2_control] Fixed joint ['world_to_right_base'] (Entity='99') is skipped.
+[gazebo-1] [INFO] [1797077790.317885792] [gz_ros_control]: Loading controller_manager
+[gazebo-1] [INFO] [1797077790.337973061] [controller_manager]: Using ROS clock for triggering controller manager cycles.
+[gazebo-1] [WARN] [1797077790.338043871] [controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[gazebo-1] [INFO] [1797077790.349429953] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[gazebo-1] [WARN] [1797077790.349539013] [gz_ros_control]: Waiting RM to load and initialize hardware...
+[gazebo-1] [INFO] [1797077790.360074823] [controller_manager]: Received robot description from topic.
+[gazebo-1] [INFO] [1797077790.360353497] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[gazebo-1] [INFO] [1797077790.366152957] [gz_ros_control]: The position_proportional_gain has been set to: 0.1
+[gazebo-1] [INFO] [1797077790.366279654] [gz_ros_control]: Loading joint: left_joint_1
+[gazebo-1] [INFO] [1797077790.366289429] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077790.366297632] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366306777] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797077790.366315484] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077790.366325110] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077790.366328117] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366340406] [gz_ros_control]: Loading joint: left_joint_2
+[gazebo-1] [INFO] [1797077790.366343616] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077790.366346586] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366352930] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797077790.366356164] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077790.366358887] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077790.366361291] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366368295] [gz_ros_control]: Loading joint: left_joint_3
+[gazebo-1] [INFO] [1797077790.366371340] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077790.366374014] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366377433] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797077790.366380347] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077790.366383032] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077790.366385913] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366393213] [gz_ros_control]: Loading joint: left_joint_4
+[gazebo-1] [INFO] [1797077790.366396158] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077790.366398857] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366401470] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797077790.366404436] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077790.366406979] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077790.366409601] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366416466] [gz_ros_control]: Loading joint: left_gripper_left_joint
+[gazebo-1] [INFO] [1797077790.366419852] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077790.366422476] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366426398] [gz_ros_control]: 			 found initial value: 0.040000
+[gazebo-1] [INFO] [1797077790.366430231] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077790.366432999] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077790.366435461] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366442913] [gz_ros_control]: Loading joint: left_gripper_right_joint
+[gazebo-1] [INFO] [1797077790.366446038] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077790.366448775] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366451382] [gz_ros_control]: 			 found initial value: 0.040000
+[gazebo-1] [INFO] [1797077790.366454456] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077790.366457220] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077790.366459748] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366466339] [gz_ros_control]: Loading joint: right_joint_1
+[gazebo-1] [INFO] [1797077790.366469331] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077790.366473490] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366475991] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797077790.366514449] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077790.366517674] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077790.366520337] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366527283] [gz_ros_control]: Loading joint: right_joint_2
+[gazebo-1] [INFO] [1797077790.366530192] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077790.366532910] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366535362] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797077790.366538300] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077790.366540825] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077790.366543280] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366549773] [gz_ros_control]: Loading joint: right_joint_3
+[gazebo-1] [INFO] [1797077790.366552894] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077790.366555405] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366559550] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797077790.366562516] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077790.366565275] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077790.366567904] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366575493] [gz_ros_control]: Loading joint: right_joint_4
+[gazebo-1] [INFO] [1797077790.366578770] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077790.366581261] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366583684] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797077790.366586633] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077790.366589313] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077790.366591678] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366598546] [gz_ros_control]: Loading joint: right_gripper_left_joint
+[gazebo-1] [INFO] [1797077790.366602244] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077790.366605071] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366607778] [gz_ros_control]: 			 found initial value: 0.040000
+[gazebo-1] [INFO] [1797077790.366610799] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077790.366613565] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077790.366615992] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366622140] [gz_ros_control]: Loading joint: right_gripper_right_joint
+[gazebo-1] [INFO] [1797077790.366625264] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077790.366627832] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366630535] [gz_ros_control]: 			 found initial value: 0.040000
+[gazebo-1] [INFO] [1797077790.366633526] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077790.366636115] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077790.366640266] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077790.366802847] [controller_manager]: Initialize hardware 'DualArmSystem' 
+[gazebo-1] [WARN] [1797077790.366823306] [controller_manager.hardware_component.system.DualArmSystem]: Executor is not available during hardware component initialization for 'DualArmSystem'. Skipping node creation!
+[gazebo-1] [INFO] [1797077790.366910522] [controller_manager]: Successful initialization of hardware 'DualArmSystem'
+[gazebo-1] [INFO] [1797077790.367140952] [controller_manager]: Activating component 'DualArmSystem'.
+[gazebo-1] [INFO] [1797077790.367154844] [resource_manager]: 'configure' hardware 'DualArmSystem' 
+[gazebo-1] [INFO] [1797077790.367160547] [gz_ros_control]: System Successfully configured!
+[gazebo-1] [INFO] [1797077790.367166591] [resource_manager]: Successful 'configure' of hardware 'DualArmSystem'
+[gazebo-1] [INFO] [1797077790.367177228] [resource_manager]: 'activate' hardware 'DualArmSystem' 
+[gazebo-1] [INFO] [1797077790.367194254] [resource_manager]: Successful 'activate' of hardware 'DualArmSystem'
+[gazebo-1] [WARN] [1797077790.367274686] [controller_manager]: Component 'DualArmSystem' does not have read or write statistics initialized, skipping registration.
+[gazebo-1] [INFO] [1797077790.367282642] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[controller_watchdog.py-4] [INFO] [1797077790.447525929] [dual_arm_controller_watchdog]: Spawning/activating controller: joint_state_broadcaster
+[parameter_bridge-3] [INFO] [1797077790.523303989] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797077790.525558058] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/sim_camera/image (gz.msgs.Image) -> /sim_camera/image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797077790.528693721] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/shared_box/pose (gz.msgs.Pose) -> /shared_box/pose (geometry_msgs/msg/PoseStamped)] (Lazy 0)
+[controller_watchdog.py-4] [INFO] [1797077791.191525844] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+[gazebo-1] [WARN] [1797077792.354740633] [gz_ros_control]:  Desired controller update period (0.01 s) is slower than the gazebo simulation period (0.002 s).
+[gazebo-1] [INFO] [1797077793.949592917] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[gazebo-1] [INFO] [1797077793.949740334] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[gazebo-1] [INFO] [1797077793.960391294] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file /home/sarath/dexterarm_project/install/dexterarm_control/share/dexterarm_control/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[controller_watchdog.py-4] [INFO] [1797077793.999599053] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[gazebo-1] [INFO] [1797077794.001686415] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[gazebo-1] [INFO] [1797077794.002265488] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[gazebo-1] [INFO] [1797077794.045562706] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[gazebo-1] [INFO] [1797077794.052709864] [controller_manager]: Successfully switched controllers!
+[controller_watchdog.py-4] [INFO] [1797077794.063373561] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[controller_watchdog.py-4] [INFO] [1797077794.296835493] [dual_arm_controller_watchdog]: Spawning/activating controller: left_arm_controller
+[controller_watchdog.py-4] [INFO] [1797077795.829396192] [spawner_left_arm_controller]: waiting for service /controller_manager/list_controllers to become available...
+[gazebo-1] [INFO] [1797077796.086267072] [controller_manager]: Loading controller : 'left_arm_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gazebo-1] [INFO] [1797077796.086467190] [controller_manager]: Loading controller 'left_arm_controller'
+[gazebo-1] [INFO] [1797077796.104097590] [controller_manager]: Controller 'left_arm_controller' node arguments: --ros-args --params-file /home/sarath/dexterarm_project/install/dexterarm_control/share/dexterarm_control/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[controller_watchdog.py-4] [INFO] [1797077796.172733685] [spawner_left_arm_controller]: Loaded left_arm_controller
+[gazebo-1] [INFO] [1797077796.175304530] [controller_manager]: Configuring controller: 'left_arm_controller'
+[gazebo-1] [INFO] [1797077796.175993181] [left_arm_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gazebo-1] [INFO] [1797077796.176406907] [left_arm_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gazebo-1] [INFO] [1797077796.176483483] [left_arm_controller]: Using 'splines' interpolation method.
+[gazebo-1] [INFO] [1797077796.185267631] [left_arm_controller]: Action status changes will be monitored at 20.00 Hz.
+[gazebo-1] [INFO] [1797077796.210384655] [left_arm_controller]: Setting initial scaling factor to 1.000000
+[gazebo-1] [INFO] [1797077796.210480100] [left_arm_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gazebo-1] [INFO] [1797077796.220477270] [controller_manager]: Activating controllers: [ left_arm_controller ]
+[gazebo-1] [INFO] [1797077796.225797353] [left_arm_controller]: action_execution_timeout is disabled (set to 0.0)
+[gazebo-1] [INFO] [1797077796.226031636] [controller_manager]: Successfully switched controllers!
+[controller_watchdog.py-4] [INFO] [1797077796.237686583] [spawner_left_arm_controller]: Configured and activated left_arm_controller
+[controller_watchdog.py-4] [INFO] [1797077796.474790886] [dual_arm_controller_watchdog]: Spawning/activating controller: left_gripper_controller
+[gazebo-1] [INFO] [1797077797.800225306] [controller_manager]: Loading controller : 'left_gripper_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gazebo-1] [INFO] [1797077797.800416673] [controller_manager]: Loading controller 'left_gripper_controller'
+[gazebo-1] [INFO] [1797077797.801378621] [controller_manager]: Controller 'left_gripper_controller' node arguments: --ros-args --params-file /home/sarath/dexterarm_project/install/dexterarm_control/share/dexterarm_control/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[controller_watchdog.py-4] [INFO] [1797077797.867800424] [spawner_left_gripper_controller]: Loaded left_gripper_controller
+[gazebo-1] [INFO] [1797077797.870504098] [controller_manager]: Configuring controller: 'left_gripper_controller'
+[gazebo-1] [INFO] [1797077797.870837917] [left_gripper_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gazebo-1] [INFO] [1797077797.870909717] [left_gripper_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gazebo-1] [INFO] [1797077797.870923994] [left_gripper_controller]: Using 'splines' interpolation method.
+[gazebo-1] [INFO] [1797077797.873934280] [left_gripper_controller]: Action status changes will be monitored at 20.00 Hz.
+[gazebo-1] [INFO] [1797077797.883718684] [left_gripper_controller]: Setting initial scaling factor to 1.000000
+[gazebo-1] [INFO] [1797077797.883798114] [left_gripper_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gazebo-1] [INFO] [1797077797.897351413] [controller_manager]: Activating controllers: [ left_gripper_controller ]
+[gazebo-1] [INFO] [1797077797.901704949] [controller_manager]: Successfully switched controllers!
+[controller_watchdog.py-4] [INFO] [1797077797.913529738] [spawner_left_gripper_controller]: Configured and activated left_gripper_controller
+[controller_watchdog.py-4] [INFO] [1797077798.169790581] [dual_arm_controller_watchdog]: Spawning/activating controller: right_arm_controller
+[controller_watchdog.py-4] [INFO] [1797077799.390770587] [spawner_right_arm_controller]: waiting for service /controller_manager/list_controllers to become available...
+[gazebo-1] [INFO] [1797077799.895595188] [controller_manager]: Loading controller : 'right_arm_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gazebo-1] [INFO] [1797077799.895725282] [controller_manager]: Loading controller 'right_arm_controller'
+[gazebo-1] [INFO] [1797077799.896941145] [controller_manager]: Controller 'right_arm_controller' node arguments: --ros-args --params-file /home/sarath/dexterarm_project/install/dexterarm_control/share/dexterarm_control/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[controller_watchdog.py-4] [INFO] [1797077799.961391686] [spawner_right_arm_controller]: Loaded right_arm_controller
+[gazebo-1] [INFO] [1797077799.964254232] [controller_manager]: Configuring controller: 'right_arm_controller'
+[gazebo-1] [INFO] [1797077799.964530039] [right_arm_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gazebo-1] [INFO] [1797077799.964552801] [right_arm_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gazebo-1] [INFO] [1797077799.964611007] [right_arm_controller]: Using 'splines' interpolation method.
+[gazebo-1] [INFO] [1797077799.967494403] [right_arm_controller]: Action status changes will be monitored at 20.00 Hz.
+[gazebo-1] [INFO] [1797077799.981579719] [right_arm_controller]: Setting initial scaling factor to 1.000000
+[gazebo-1] [INFO] [1797077799.981670324] [right_arm_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gazebo-1] [INFO] [1797077799.990727592] [controller_manager]: Activating controllers: [ right_arm_controller ]
+[gazebo-1] [INFO] [1797077799.996419522] [controller_manager]: Successfully switched controllers!
+[controller_watchdog.py-4] [INFO] [1797077800.007597439] [spawner_right_arm_controller]: Configured and activated right_arm_controller
+[controller_watchdog.py-4] [INFO] [1797077800.246926660] [dual_arm_controller_watchdog]: Spawning/activating controller: right_gripper_controller
+[controller_watchdog.py-4] [INFO] [1797077802.014749342] [spawner_right_gripper_controller]: waiting for service /controller_manager/list_controllers to become available...
+[gazebo-1] [INFO] [1797077803.019318943] [controller_manager]: Loading controller : 'right_gripper_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gazebo-1] [INFO] [1797077803.019492662] [controller_manager]: Loading controller 'right_gripper_controller'
+[gazebo-1] [INFO] [1797077803.020233811] [controller_manager]: Controller 'right_gripper_controller' node arguments: --ros-args --params-file /home/sarath/dexterarm_project/install/dexterarm_control/share/dexterarm_control/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[controller_watchdog.py-4] [INFO] [1797077803.064332267] [spawner_right_gripper_controller]: Loaded right_gripper_controller
+[gazebo-1] [INFO] [1797077803.067086556] [controller_manager]: Configuring controller: 'right_gripper_controller'
+[gazebo-1] [INFO] [1797077803.067384487] [right_gripper_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gazebo-1] [INFO] [1797077803.067457492] [right_gripper_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gazebo-1] [INFO] [1797077803.067524761] [right_gripper_controller]: Using 'splines' interpolation method.
+[gazebo-1] [INFO] [1797077803.070545687] [right_gripper_controller]: Action status changes will be monitored at 20.00 Hz.
+[gazebo-1] [INFO] [1797077803.082732278] [right_gripper_controller]: Setting initial scaling factor to 1.000000
+[gazebo-1] [INFO] [1797077803.082825794] [right_gripper_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gazebo-1] [INFO] [1797077803.094914153] [controller_manager]: Activating controllers: [ right_gripper_controller ]
+[gazebo-1] [INFO] [1797077803.102189970] [controller_manager]: Successfully switched controllers!
+[controller_watchdog.py-4] [INFO] [1797077803.122086639] [spawner_right_gripper_controller]: Configured and activated right_gripper_controller
+[gazebo-1] [INFO] [1797077804.943188783] [left_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797077804.943302922] [left_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797077806.609230704] [left_arm_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797077806.652831029] [right_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797077806.652915539] [right_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797077808.329363169] [right_arm_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797077808.361767155] [left_gripper_controller]: Received new action goal
+[gazebo-1] [INFO] [1797077808.362038347] [left_gripper_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797077809.223755122] [left_gripper_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797077809.272878099] [right_gripper_controller]: Received new action goal
+[gazebo-1] [INFO] [1797077809.272976214] [right_gripper_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797077810.133546878] [right_gripper_controller]: Goal reached, success!

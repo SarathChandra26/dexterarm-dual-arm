@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="dexterarm_dual">
+
+  <xacro:arg name="use_sim" default="true"/>
+  <xacro:arg name="controllers_yaml" default="$(find dexterarm_control)/config/controllers.yaml"/>
+
+  <xacro:include filename="$(find dexterarm_description)/urdf/materials.xacro"/>
+  <xacro:include filename="$(find dexterarm_description)/urdf/dexterarm_macro.urdf.xacro"/>
+
+  <link name="world"/>
+
+  <xacro:dexterarm_arm
+    prefix="left_"
+    parent_link="world"
+    origin_xyz="0.0 -0.34 0.75"
+    origin_rpy="0 0 0"
+    arm_color="robot_blue"/>
+
+  <xacro:dexterarm_arm
+    prefix="right_"
+    parent_link="world"
+    origin_xyz="0.0 0.34 0.75"
+    origin_rpy="0 0 0"
+    arm_color="robot_teal"/>
+
+  <ros2_control name="DualArmSystem" type="system">
+    <hardware>
+      <xacro:if value="$(arg use_sim)">
+        <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+      </xacro:if>
+      <xacro:unless value="$(arg use_sim)">
+        <plugin>mock_components/GenericSystem</plugin>
+      </xacro:unless>
+    </hardware>
+    <xacro:dexterarm_ros2_control_joints prefix="left_"/>
+    <xacro:dexterarm_ros2_control_joints prefix="right_"/>
+  </ros2_control>
+
+  <xacro:if value="$(arg use_sim)">
+    <gazebo>
+      <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+        <parameters>$(arg controllers_yaml)</parameters>
+      </plugin>
+    </gazebo>
+  </xacro:if>
+
+</robot>

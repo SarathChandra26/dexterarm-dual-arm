@@ -1,0 +1,1036 @@
+[INFO] [launch]: All log files can be found below /home/sarath/.ros/log/2026-12-12-15-50-39-979383-BOOK-6EIT66B9M4-23604
+[INFO] [launch]: Default logging verbosity is set to INFO
+WARNING:root:[33;21mCannot infer URDF from `/home/sarath/dexterarm_project/install/dexterarm_moveit_config/share/dexterarm_moveit_config`. -- using config/dexterarm_dual.urdf[0m
+WARNING:root:[33;21mCannot infer SRDF from `/home/sarath/dexterarm_project/install/dexterarm_moveit_config/share/dexterarm_moveit_config`. -- using config/dexterarm_dual.srdf[0m
+[INFO] [gazebo-1]: process started with pid [23610]
+[INFO] [robot_state_publisher-2]: process started with pid [23611]
+[INFO] [parameter_bridge-3]: process started with pid [23612]
+[INFO] [controller_watchdog.py-4]: process started with pid [23613]
+[robot_state_publisher-2] [INFO] [1797090641.059779802] [robot_state_publisher]: Robot initialized
+[gazebo-1] [INFO] [1797090641.696042251] [gz_ros_control]: [gz_ros2_control] Fixed joint ['world_to_left_base'] (Entity='108') is skipped.
+[gazebo-1] [INFO] [1797090641.696224365] [gz_ros_control]: [gz_ros2_control] Fixed joint ['world_to_right_base'] (Entity='115') is skipped.
+[gazebo-1] [INFO] [1797090641.697399718] [gz_ros_control]: Loading controller_manager
+[gazebo-1] [INFO] [1797090641.711119415] [controller_manager]: Using ROS clock for triggering controller manager cycles.
+[gazebo-1] [WARN] [1797090641.711230811] [controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[gazebo-1] [INFO] [1797090641.719270996] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[gazebo-1] [WARN] [1797090641.719358114] [gz_ros_control]: Waiting RM to load and initialize hardware...
+[parameter_bridge-3] [INFO] [1797090642.094554451] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797090642.096356830] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/sim_camera/image (gz.msgs.Image) -> /sim_camera/image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797090642.099400810] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/shared_box/pose (gz.msgs.Pose) -> /shared_box/pose (geometry_msgs/msg/PoseStamped)] (Lazy 0)
+[gazebo-1] [WARN] [1797090642.719658337] [controller_manager]: Waiting for data on 'robot_description' topic to finish initialization
+[gazebo-1] [WARN] [1797090643.719462802] [gz_ros_control]: Waiting RM to load and initialize hardware...
+[gazebo-1] [WARN] [1797090643.719557352] [controller_manager]: Waiting for data on 'robot_description' topic to finish initialization
+[gazebo-1] [WARN] [1797090644.719497008] [controller_manager]: Waiting for data on 'robot_description' topic to finish initialization
+[gazebo-1] [INFO] [1797090644.799539066] [controller_manager]: Received robot description from topic.
+[gazebo-1] [INFO] [1797090644.799648567] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[gazebo-1] [INFO] [1797090644.804482950] [gz_ros_control]: The position_proportional_gain has been set to: 0.1
+[gazebo-1] [INFO] [1797090644.804582121] [gz_ros_control]: Loading joint: left_joint_1
+[gazebo-1] [INFO] [1797090644.804590497] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090644.804596078] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804604255] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797090644.804613136] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090644.804637826] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090644.804646146] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804674199] [gz_ros_control]: Loading joint: left_joint_2
+[gazebo-1] [INFO] [1797090644.804682117] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090644.804686084] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804690424] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797090644.804694226] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090644.804697519] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090644.804700160] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804707809] [gz_ros_control]: Loading joint: left_joint_3
+[gazebo-1] [INFO] [1797090644.804710654] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090644.804713149] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804716206] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797090644.804718879] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090644.804721430] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090644.804723746] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804730406] [gz_ros_control]: Loading joint: left_joint_4
+[gazebo-1] [INFO] [1797090644.804733114] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090644.804735460] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804737867] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797090644.804740640] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090644.804743036] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090644.804745245] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804751594] [gz_ros_control]: Loading joint: left_gripper_left_joint
+[gazebo-1] [INFO] [1797090644.804754812] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090644.804757291] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804761046] [gz_ros_control]: 			 found initial value: 0.040000
+[gazebo-1] [INFO] [1797090644.804764646] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090644.804769459] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090644.804771791] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804778536] [gz_ros_control]: Loading joint: left_gripper_right_joint
+[gazebo-1] [INFO] [1797090644.804781781] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090644.804784242] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804786625] [gz_ros_control]: 			 found initial value: 0.040000
+[gazebo-1] [INFO] [1797090644.804823817] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090644.804826739] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090644.804829081] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804835737] [gz_ros_control]: Loading joint: right_joint_1
+[gazebo-1] [INFO] [1797090644.804838920] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090644.804841368] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804843759] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797090644.804846524] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090644.804848912] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090644.804851177] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804857361] [gz_ros_control]: Loading joint: right_joint_2
+[gazebo-1] [INFO] [1797090644.804860032] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090644.804862396] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804864878] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797090644.804867497] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090644.804869852] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090644.804872277] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804878869] [gz_ros_control]: Loading joint: right_joint_3
+[gazebo-1] [INFO] [1797090644.804881586] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090644.804883930] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804887896] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797090644.804890648] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090644.804893175] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090644.804895726] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804902859] [gz_ros_control]: Loading joint: right_joint_4
+[gazebo-1] [INFO] [1797090644.804905633] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090644.804908109] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804910544] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797090644.804913184] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090644.804915496] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090644.804917779] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804925903] [gz_ros_control]: Loading joint: right_gripper_left_joint
+[gazebo-1] [INFO] [1797090644.804929006] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090644.804931391] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804934550] [gz_ros_control]: 			 found initial value: 0.040000
+[gazebo-1] [INFO] [1797090644.804937381] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090644.804940045] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090644.804942299] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804948160] [gz_ros_control]: Loading joint: right_gripper_right_joint
+[gazebo-1] [INFO] [1797090644.804951001] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090644.804953534] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.804956001] [gz_ros_control]: 			 found initial value: 0.040000
+[gazebo-1] [INFO] [1797090644.804958719] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090644.804961127] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090644.804963348] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090644.805208973] [controller_manager]: Initialize hardware 'DualArmSystem' 
+[gazebo-1] [WARN] [1797090644.805245086] [controller_manager.hardware_component.system.DualArmSystem]: Executor is not available during hardware component initialization for 'DualArmSystem'. Skipping node creation!
+[gazebo-1] [INFO] [1797090644.805358969] [controller_manager]: Successful initialization of hardware 'DualArmSystem'
+[gazebo-1] [INFO] [1797090644.805584278] [controller_manager]: Activating component 'DualArmSystem'.
+[gazebo-1] [INFO] [1797090644.805602117] [resource_manager]: 'configure' hardware 'DualArmSystem' 
+[gazebo-1] [INFO] [1797090644.805608304] [gz_ros_control]: System Successfully configured!
+[gazebo-1] [INFO] [1797090644.805613847] [resource_manager]: Successful 'configure' of hardware 'DualArmSystem'
+[gazebo-1] [INFO] [1797090644.805624325] [resource_manager]: 'activate' hardware 'DualArmSystem' 
+[gazebo-1] [INFO] [1797090644.805639126] [resource_manager]: Successful 'activate' of hardware 'DualArmSystem'
+[gazebo-1] [WARN] [1797090644.805746405] [controller_manager]: Component 'DualArmSystem' does not have read or write statistics initialized, skipping registration.
+[gazebo-1] [INFO] [1797090644.805759225] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[controller_watchdog.py-4] [INFO] [1797090645.007746595] [dual_arm_controller_watchdog]: Spawning/activating controllers: ['joint_state_broadcaster', 'left_arm_controller', 'left_gripper_controller', 'right_arm_controller', 'right_gripper_controller']
+[gazebo-1] [WARN] [1797090645.724543347] [gz_ros_control]:  Desired controller update period (0.01 s) is slower than the gazebo simulation period (0.002 s).
+[controller_watchdog.py-4] [INFO] [1797090645.738661930] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+[gazebo-1] [INFO] [1797090645.991454483] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[gazebo-1] [INFO] [1797090645.991527954] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[gazebo-1] [INFO] [1797090645.997278326] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file /home/sarath/dexterarm_project/install/dexterarm_control/share/dexterarm_control/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[controller_watchdog.py-4] [INFO] [1797090646.026925841] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[gazebo-1] [INFO] [1797090646.028383184] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[gazebo-1] [INFO] [1797090646.028760154] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[gazebo-1] [INFO] [1797090646.044292455] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[gazebo-1] [INFO] [1797090646.472433595] [controller_manager]: Successfully switched controllers!
+[controller_watchdog.py-4] [INFO] [1797090646.484888066] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[gazebo-1] [INFO] [1797090646.487380560] [controller_manager]: Loading controller : 'left_arm_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gazebo-1] [INFO] [1797090646.487579379] [controller_manager]: Loading controller 'left_arm_controller'
+[gazebo-1] [INFO] [1797090646.496415965] [controller_manager]: Controller 'left_arm_controller' node arguments: --ros-args --params-file /home/sarath/dexterarm_project/install/dexterarm_control/share/dexterarm_control/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[controller_watchdog.py-4] [INFO] [1797090646.534749372] [spawner_joint_state_broadcaster]: Loaded left_arm_controller
+[gazebo-1] [INFO] [1797090646.535615260] [controller_manager]: Configuring controller: 'left_arm_controller'
+[gazebo-1] [INFO] [1797090646.535999586] [left_arm_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gazebo-1] [INFO] [1797090646.536059716] [left_arm_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gazebo-1] [INFO] [1797090646.536112953] [left_arm_controller]: Using 'splines' interpolation method.
+[gazebo-1] [INFO] [1797090646.546133551] [left_arm_controller]: Action status changes will be monitored at 20.00 Hz.
+[gazebo-1] [INFO] [1797090646.574950472] [left_arm_controller]: Setting initial scaling factor to 1.000000
+[gazebo-1] [INFO] [1797090646.575058934] [left_arm_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gazebo-1] [INFO] [1797090646.584465889] [controller_manager]: Activating controllers: [ left_arm_controller ]
+[gazebo-1] [INFO] [1797090646.593266431] [left_arm_controller]: action_execution_timeout is disabled (set to 0.0)
+[gazebo-1] [INFO] [1797090646.593569412] [controller_manager]: Successfully switched controllers!
+[controller_watchdog.py-4] [INFO] [1797090646.605516150] [spawner_joint_state_broadcaster]: Configured and activated left_arm_controller
+[gazebo-1] [INFO] [1797090646.608070987] [controller_manager]: Loading controller : 'left_gripper_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gazebo-1] [INFO] [1797090646.608244529] [controller_manager]: Loading controller 'left_gripper_controller'
+[gazebo-1] [INFO] [1797090646.608829532] [controller_manager]: Controller 'left_gripper_controller' node arguments: --ros-args --params-file /home/sarath/dexterarm_project/install/dexterarm_control/share/dexterarm_control/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[controller_watchdog.py-4] [INFO] [1797090646.667508017] [spawner_joint_state_broadcaster]: Loaded left_gripper_controller
+[gazebo-1] [INFO] [1797090646.668513719] [controller_manager]: Configuring controller: 'left_gripper_controller'
+[gazebo-1] [INFO] [1797090646.668942260] [left_gripper_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gazebo-1] [INFO] [1797090646.669111485] [left_gripper_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gazebo-1] [INFO] [1797090646.669243016] [left_gripper_controller]: Using 'splines' interpolation method.
+[gazebo-1] [INFO] [1797090646.672316070] [left_gripper_controller]: Action status changes will be monitored at 20.00 Hz.
+[gazebo-1] [INFO] [1797090646.680926465] [left_gripper_controller]: Setting initial scaling factor to 1.000000
+[gazebo-1] [INFO] [1797090646.681010646] [left_gripper_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gazebo-1] [INFO] [1797090646.686525200] [controller_manager]: Activating controllers: [ left_gripper_controller ]
+[gazebo-1] [INFO] [1797090646.703429908] [controller_manager]: Successfully switched controllers!
+[controller_watchdog.py-4] [INFO] [1797090646.714845314] [spawner_joint_state_broadcaster]: Configured and activated left_gripper_controller
+[gazebo-1] [INFO] [1797090646.717175579] [controller_manager]: Loading controller : 'right_arm_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gazebo-1] [INFO] [1797090646.717262020] [controller_manager]: Loading controller 'right_arm_controller'
+[gazebo-1] [INFO] [1797090646.717671240] [controller_manager]: Controller 'right_arm_controller' node arguments: --ros-args --params-file /home/sarath/dexterarm_project/install/dexterarm_control/share/dexterarm_control/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[controller_watchdog.py-4] [INFO] [1797090646.755118540] [spawner_joint_state_broadcaster]: Loaded right_arm_controller
+[gazebo-1] [INFO] [1797090646.755738029] [controller_manager]: Configuring controller: 'right_arm_controller'
+[gazebo-1] [INFO] [1797090646.755960899] [right_arm_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gazebo-1] [INFO] [1797090646.756019651] [right_arm_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gazebo-1] [INFO] [1797090646.756048729] [right_arm_controller]: Using 'splines' interpolation method.
+[gazebo-1] [INFO] [1797090646.758504690] [right_arm_controller]: Action status changes will be monitored at 20.00 Hz.
+[gazebo-1] [INFO] [1797090646.770317928] [right_arm_controller]: Setting initial scaling factor to 1.000000
+[gazebo-1] [INFO] [1797090646.770415659] [right_arm_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gazebo-1] [INFO] [1797090646.781920197] [controller_manager]: Activating controllers: [ right_arm_controller ]
+[gazebo-1] [INFO] [1797090646.789738827] [controller_manager]: Successfully switched controllers!
+[controller_watchdog.py-4] [INFO] [1797090646.801615863] [spawner_joint_state_broadcaster]: Configured and activated right_arm_controller
+[gazebo-1] [INFO] [1797090646.803502860] [controller_manager]: Loading controller : 'right_gripper_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gazebo-1] [INFO] [1797090646.803564175] [controller_manager]: Loading controller 'right_gripper_controller'
+[gazebo-1] [INFO] [1797090646.804304861] [controller_manager]: Controller 'right_gripper_controller' node arguments: --ros-args --params-file /home/sarath/dexterarm_project/install/dexterarm_control/share/dexterarm_control/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[controller_watchdog.py-4] [INFO] [1797090646.843944187] [spawner_joint_state_broadcaster]: Loaded right_gripper_controller
+[gazebo-1] [INFO] [1797090646.845009831] [controller_manager]: Configuring controller: 'right_gripper_controller'
+[gazebo-1] [INFO] [1797090646.845373015] [right_gripper_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gazebo-1] [INFO] [1797090646.845458041] [right_gripper_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gazebo-1] [INFO] [1797090646.845482050] [right_gripper_controller]: Using 'splines' interpolation method.
+[gazebo-1] [INFO] [1797090646.851659717] [right_gripper_controller]: Action status changes will be monitored at 20.00 Hz.
+[gazebo-1] [INFO] [1797090646.864431026] [right_gripper_controller]: Setting initial scaling factor to 1.000000
+[gazebo-1] [INFO] [1797090646.864533605] [right_gripper_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gazebo-1] [INFO] [1797090646.867937313] [controller_manager]: Activating controllers: [ right_gripper_controller ]
+[gazebo-1] [INFO] [1797090646.876495264] [controller_manager]: Successfully switched controllers!
+[controller_watchdog.py-4] [INFO] [1797090646.887907030] [spawner_joint_state_broadcaster]: Configured and activated right_gripper_controller
+WARNING:root:[33;21mCannot infer URDF from `/home/sarath/dexterarm_project/install/dexterarm_moveit_config/share/dexterarm_moveit_config`. -- using config/dexterarm_dual.urdf[0m
+WARNING:root:[33;21mCannot infer SRDF from `/home/sarath/dexterarm_project/install/dexterarm_moveit_config/share/dexterarm_moveit_config`. -- using config/dexterarm_dual.srdf[0m
+[INFO] [move_group-5]: process started with pid [23805]
+[move_group-5] [INFO] [1797090647.368884324] [move_group.moveit.moveit.ros.rdf_loader]: Loaded robot model in 0 seconds
+[move_group-5] [INFO] [1797090647.369238062] [move_group.moveit.moveit.core.robot_model]: Loading robot model 'dexterarm_dual'...
+[move_group-5] [INFO] [1797090647.374951485] [move_group.moveit.moveit.kinematics.kdl_kinematics_plugin]: Joint weights for group 'left_arm': 1 1 1 1
+[move_group-5] [INFO] [1797090647.375377157] [move_group.moveit.moveit.kinematics.kdl_kinematics_plugin]: Joint weights for group 'right_arm': 1 1 1 1
+[move_group-5] [INFO] [1797090647.420881595] [move_group.moveit.moveit.ros.planning_scene_monitor]: Publishing maintained planning scene on 'monitored_planning_scene'
+[move_group-5] [INFO] [1797090647.421469875] [move_group.moveit.moveit.ros.moveit_cpp]: Listening to 'joint_states' for joint states
+[move_group-5] [INFO] [1797090647.770917491] [move_group.moveit.moveit.ros.current_state_monitor]: Listening to joint states on topic 'joint_states'
+[move_group-5] [INFO] [1797090647.773337124] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to '/attached_collision_object' for attached collision objects
+[move_group-5] [INFO] [1797090647.773438377] [move_group.moveit.moveit.ros.planning_scene_monitor]: Stopping existing planning scene publisher.
+[move_group-5] [INFO] [1797090647.773846842] [move_group.moveit.moveit.ros.planning_scene_monitor]: Stopped publishing maintained planning scene.
+[move_group-5] [INFO] [1797090647.779108331] [move_group.moveit.moveit.ros.planning_scene_monitor]: Publishing maintained planning scene on 'monitored_planning_scene'
+[move_group-5] [INFO] [1797090647.779347684] [move_group.moveit.moveit.ros.planning_scene_monitor]: Starting planning scene monitor
+[move_group-5] [INFO] [1797090647.782738723] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to '/planning_scene'
+[move_group-5] [INFO] [1797090647.782830698] [move_group.moveit.moveit.ros.planning_scene_monitor]: Starting world geometry update monitor for collision objects, attached objects, octomap updates.
+[move_group-5] [INFO] [1797090647.792652080] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to 'collision_object'
+[move_group-5] [INFO] [1797090647.794622321] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to 'planning_scene_world' for planning scene world geometry
+[move_group-5] [WARN] [1797090647.795409227] [move_group.moveit.moveit.ros.occupancy_map_monitor]: Resolution not specified for Octomap. Assuming resolution = 0.1 instead
+[move_group-5] [ERROR] [1797090647.795459884] [move_group.moveit.moveit.ros.occupancy_map_monitor]: No 3D sensor plugin(s) defined for octomap updates
+[move_group-5] [INFO] [1797090647.830414346] [move_group.moveit.moveit.ros.planning_pipeline]: Successfully loaded planner 'OMPL'
+[move_group-5] [INFO] [1797090647.831914540] [move_group]: Try loading adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090647.833882989] [move_group]: Loaded adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090647.833967690] [move_group]: Try loading adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-5] [INFO] [1797090647.834753371] [move_group]: Loaded adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[move_group-5] [INFO] [1797090647.834785917] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-5] [INFO] [1797090647.834877602] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[move_group-5] [INFO] [1797090647.834893883] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-5] [INFO] [1797090647.834912279] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[move_group-5] [INFO] [1797090647.836413874] [move_group]: Try loading adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090647.841845499] [move_group]: Loaded adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090647.841919063] [move_group]: Try loading adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-5] [INFO] [1797090647.847104902] [move_group]: Loaded adapter 'default_planning_response_adapters/ValidateSolution'
+[move_group-5] [INFO] [1797090647.847208440] [move_group]: Try loading adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-5] [INFO] [1797090647.850523099] [move_group]: Loaded adapter 'default_planning_response_adapters/DisplayMotionPath'
+[move_group-5] [INFO] [1797090647.965258169] [move_group.moveit.moveit.plugins.simple_controller_manager]: Added FollowJointTrajectory controller for left_arm_controller
+[move_group-5] [INFO] [1797090647.978933384] [move_group.moveit.moveit.plugins.simple_controller_manager]: Added FollowJointTrajectory controller for left_gripper_controller
+[move_group-5] [INFO] [1797090647.988321078] [move_group.moveit.moveit.plugins.simple_controller_manager]: Added FollowJointTrajectory controller for right_arm_controller
+[move_group-5] [INFO] [1797090648.015710347] [move_group.moveit.moveit.plugins.simple_controller_manager]: Added FollowJointTrajectory controller for right_gripper_controller
+[move_group-5] [INFO] [1797090648.016661546] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090648.016875181] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090648.019872735] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Trajectory execution is managing controllers
+[move_group-5] [INFO] [1797090648.020040921] [move_group]: MoveGroup debug mode is ON
+[INFO] [arm_agent-6]: process started with pid [23832]
+[INFO] [arm_agent-7]: process started with pid [23834]
+[move_group-5] [INFO] [1797090648.107788526] [move_group.moveit.moveit.ros.move_group.executable]: 
+[move_group-5] 
+[move_group-5] ********************************************************
+[move_group-5] * MoveGroup using: 
+[move_group-5] *     - apply_planning_scene_service
+[move_group-5] *     - clear_octomap_service
+[move_group-5] *     - get_group_urdf
+[move_group-5] *     - load_geometry_from_file
+[move_group-5] *     - CartesianPathService
+[move_group-5] *     - execute_trajectory_action
+[move_group-5] *     - get_planning_scene_service
+[move_group-5] *     - kinematics_service
+[move_group-5] *     - move_action
+[move_group-5] *     - motion_plan_service
+[move_group-5] *     - query_planners_service
+[move_group-5] *     - state_validation_service
+[move_group-5] *     - save_geometry_to_file
+[move_group-5] ********************************************************
+[move_group-5] 
+[move_group-5] [INFO] [1797090648.108032366] [move_group.moveit.moveit.ros.move_group.context]: MoveGroup context using pipeline ompl
+[move_group-5] [INFO] [1797090648.108065423] [move_group.moveit.moveit.ros.move_group.context]: MoveGroup context initialization complete
+[move_group-5] [96mLoading 'move_group/ApplyPlanningSceneService'...[0m
+[move_group-5] [96mLoading 'move_group/ClearOctomapService'...[0m
+[move_group-5] [96mLoading 'move_group/GetUrdfService'...[0m
+[move_group-5] [96mLoading 'move_group/LoadGeometryFromFileService'...[0m
+[move_group-5] [96mLoading 'move_group/MoveGroupCartesianPathService'...[0m
+[move_group-5] [96mLoading 'move_group/MoveGroupExecuteTrajectoryAction'...[0m
+[move_group-5] [96mLoading 'move_group/MoveGroupGetPlanningSceneService'...[0m
+[move_group-5] [96mLoading 'move_group/MoveGroupKinematicsService'...[0m
+[move_group-5] [96mLoading 'move_group/MoveGroupMoveAction'...[0m
+[move_group-5] [96mLoading 'move_group/MoveGroupPlanService'...[0m
+[move_group-5] [96mLoading 'move_group/MoveGroupQueryPlannersService'...[0m
+[move_group-5] [96mLoading 'move_group/MoveGroupStateValidationService'...[0m
+[move_group-5] [96mLoading 'move_group/SaveGeometryToFileService'...[0m
+[move_group-5] 
+[move_group-5] [92mYou can start planning now![0m
+[move_group-5] 
+[INFO] [coordinator-8]: process started with pid [23879]
+[arm_agent-7] [INFO] [1797090649.261530285] [right_arm_agent]: Started right_arm_agent monitoring right_arm_controller
+[arm_agent-6] [INFO] [1797090649.273370111] [left_arm_agent]: Started left_arm_agent monitoring left_arm_controller
+[coordinator-8] [INFO] [1797090651.794925849] [dual_arm_coordinator]: [STATE] -> IDLE
+[coordinator-8] [INFO] [1797090651.796348994] [dual_arm_coordinator]: DualArmCoordinator ready on /dual_arm/transport_box
+[coordinator-8] [INFO] [1797090657.143590928] [dual_arm_coordinator]: [STATE] -> TARGET_RECEIVED
+[coordinator-8] [INFO] [1797090657.161026196] [dual_arm_coordinator]: Transporting box from (-0.220, -0.000) -> region_b (0.260, -0.100)
+[coordinator-8] [INFO] [1797090657.194588981] [dual_arm_coordinator]: [STATE] -> APPROACHING
+[move_group-5] [INFO] [1797090657.504438204] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-5] [INFO] [1797090657.505982922] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-5] [INFO] [1797090657.515271187] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-5] [WARN] [1797090657.515636828] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as start state in the motion planning request
+[move_group-5] [WARN] [1797090657.515745936] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-5] [INFO] [1797090657.515886562] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 2
+[move_group-5] [INFO] [1797090657.517240706] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090657.517460205] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090657.517494896] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090657.517569257] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [INFO] [1797090657.517733884] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [INFO] [1797090657.521099264] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'dual_gripper' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090657.521820717] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090657.550353331] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090657.551221469] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090657.551675071] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090657.551872153] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-5] [INFO] [1797090657.552374840] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090657.552466027] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090657.552687268] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-5] [INFO] [1797090657.559723166] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-5] [INFO] [1797090657.560103042] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090657.560250487] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090657.561748687] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to left_gripper_controller
+[gazebo-1] [INFO] [1797090657.565369793] [left_gripper_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090657.565782242] [left_gripper_controller]: Accepted new action goal
+[move_group-5] [INFO] [1797090657.566868807] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: left_gripper_controller started execution
+[move_group-5] [INFO] [1797090657.566946423] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[move_group-5] [INFO] [1797090657.567106606] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to right_gripper_controller
+[gazebo-1] [INFO] [1797090657.567807004] [right_gripper_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090657.567945934] [right_gripper_controller]: Accepted new action goal
+[move_group-5] [INFO] [1797090657.569642052] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: right_gripper_controller started execution
+[move_group-5] [INFO] [1797090657.569767797] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[gazebo-1] [INFO] [1797090657.798307972] [left_gripper_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090657.808015206] [right_gripper_controller]: Goal reached, success!
+[move_group-5] [INFO] [1797090657.818107253] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'left_gripper_controller' successfully finished
+[move_group-5] [INFO] [1797090657.819569818] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'right_gripper_controller' successfully finished
+[move_group-5] [INFO] [1797090657.820019659] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-5] [INFO] [1797090657.830172256] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[move_group-5] [INFO] [1797090657.842767129] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[move_group-5] [INFO] [1797090657.842996329] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090657.843031639] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090657.843039791] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090657.843061429] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [ERROR] [1797090657.843164059] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090657.843331886] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [ERROR] [1797090657.843365285] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [ERROR] [1797090657.843784662] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090657.844277688] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'left_arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090657.844763200] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090657.870830199] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090657.875591988] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090657.876475844] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090657.876560143] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-5] [INFO] [1797090657.904233770] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[move_group-5] [INFO] [1797090657.904415370] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090657.904440146] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090657.904446160] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090657.904461740] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [ERROR] [1797090657.904489373] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090657.904676181] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [ERROR] [1797090657.904697700] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [ERROR] [1797090657.904886895] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090657.905187087] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'right_arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090657.905364234] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090657.941237169] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090657.947343356] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090657.948805579] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090657.949065167] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[gazebo-1] [INFO] [1797090657.984815331] [left_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090657.985126243] [left_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090657.986862618] [right_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090657.987147010] [right_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090660.750014359] [right_arm_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090660.750237098] [left_arm_controller]: Goal reached, success!
+[move_group-5] [INFO] [1797090661.120784346] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[move_group-5] [INFO] [1797090661.120972979] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090661.120997168] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090661.121002818] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090661.121016982] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [ERROR] [1797090661.121041508] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090661.121090851] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [ERROR] [1797090661.121101906] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [ERROR] [1797090661.121340296] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090661.121618993] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'left_arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090661.121948058] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090661.136725792] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090661.137242382] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090661.137496224] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090661.137530987] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-5] [INFO] [1797090661.169536412] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[move_group-5] [INFO] [1797090661.169779409] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090661.169830317] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090661.169839645] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090661.169860208] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [ERROR] [1797090661.169889598] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090661.169956995] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [ERROR] [1797090661.169968309] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [ERROR] [1797090661.170177911] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090661.170523769] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'right_arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090661.171013137] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090661.189367974] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090661.190038953] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090661.190376422] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090661.190421618] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[gazebo-1] [INFO] [1797090661.218782080] [left_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090661.218869181] [left_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090661.219597291] [right_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090661.219685018] [right_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090662.036705741] [left_arm_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090662.054896484] [right_arm_controller]: Goal reached, success!
+[coordinator-8] [INFO] [1797090662.115542019] [dual_arm_coordinator]: [STATE] -> GRIPPING
+[move_group-5] [INFO] [1797090662.120598724] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-5] [INFO] [1797090662.121160734] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-5] [INFO] [1797090662.123052558] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-5] [WARN] [1797090662.123240903] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as start state in the motion planning request
+[move_group-5] [WARN] [1797090662.123302822] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-5] [INFO] [1797090662.123336534] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 2
+[move_group-5] [INFO] [1797090662.123795052] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090662.123900260] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090662.123928473] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090662.123992950] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [INFO] [1797090662.124223597] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [INFO] [1797090662.124891652] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'dual_gripper' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090662.125061675] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090662.158741033] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090662.159210776] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090662.159437599] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090662.159492136] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-5] [INFO] [1797090662.159714552] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090662.159754584] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090662.159907611] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-5] [INFO] [1797090662.162384750] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-5] [INFO] [1797090662.162522937] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090662.162564425] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090662.162862408] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to left_gripper_controller
+[gazebo-1] [INFO] [1797090662.163785686] [left_gripper_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090662.163864488] [left_gripper_controller]: Accepted new action goal
+[move_group-5] [INFO] [1797090662.164478843] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: left_gripper_controller started execution
+[move_group-5] [INFO] [1797090662.164556579] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[move_group-5] [INFO] [1797090662.164818338] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to right_gripper_controller
+[gazebo-1] [INFO] [1797090662.165973563] [right_gripper_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090662.166060774] [right_gripper_controller]: Accepted new action goal
+[move_group-5] [INFO] [1797090662.166539798] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: right_gripper_controller started execution
+[move_group-5] [INFO] [1797090662.166585456] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[gazebo-1] [INFO] [1797090662.516577202] [right_gripper_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090662.516699917] [left_gripper_controller]: Goal reached, success!
+[move_group-5] [INFO] [1797090662.565185950] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'left_gripper_controller' successfully finished
+[move_group-5] [INFO] [1797090662.566306014] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'right_gripper_controller' successfully finished
+[move_group-5] [INFO] [1797090662.570342043] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-5] [INFO] [1797090662.572608973] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[coordinator-8] [INFO] [1797090663.259834338] [dual_arm_coordinator]: [STATE] -> LIFTING
+[gazebo-1] [INFO] [1797090663.364661861] [left_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090663.364672325] [right_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090663.365099238] [right_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090663.364989015] [left_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090665.547456307] [left_arm_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090665.557262351] [right_arm_controller]: Goal reached, success!
+[coordinator-8] [INFO] [1797090665.971263271] [dual_arm_coordinator]: [STATE] -> TRANSPORTING
+[gazebo-1] [INFO] [1797090666.184149172] [left_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090666.184256419] [left_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090666.184782632] [right_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090666.184885653] [right_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090669.581904000] [left_arm_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090669.629058108] [right_arm_controller]: Goal reached, success!
+[coordinator-8] [INFO] [1797090669.772356148] [dual_arm_coordinator]: [STATE] -> PLACING
+[gazebo-1] [INFO] [1797090669.919443488] [left_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090669.919554317] [left_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090669.919853796] [right_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090669.919938852] [right_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090672.139773736] [right_arm_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090672.139912057] [left_arm_controller]: Goal reached, success!
+[coordinator-8] [INFO] [1797090672.566388093] [dual_arm_coordinator]: [STATE] -> RELEASING
+[move_group-5] [INFO] [1797090672.825946150] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-5] [INFO] [1797090672.826697319] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-5] [INFO] [1797090672.834152997] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-5] [WARN] [1797090672.834369200] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as start state in the motion planning request
+[move_group-5] [WARN] [1797090672.834413798] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-5] [INFO] [1797090672.834432084] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 2
+[move_group-5] [INFO] [1797090672.834782470] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090672.834883837] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090672.834897610] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090672.834918453] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [INFO] [1797090672.834942076] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [INFO] [1797090672.835449425] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'dual_gripper' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090672.836009756] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090672.850952983] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090672.851312735] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090672.851448626] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090672.851479034] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-5] [INFO] [1797090672.851708662] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090672.851764913] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090672.851932503] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-5] [INFO] [1797090672.855340984] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-5] [INFO] [1797090672.855480527] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090672.855542885] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090672.855773470] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to left_gripper_controller
+[gazebo-1] [INFO] [1797090672.856332779] [left_gripper_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090672.856414047] [left_gripper_controller]: Accepted new action goal
+[move_group-5] [INFO] [1797090672.856789639] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: left_gripper_controller started execution
+[move_group-5] [INFO] [1797090672.856836431] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[move_group-5] [INFO] [1797090672.857071051] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to right_gripper_controller
+[gazebo-1] [INFO] [1797090672.857717015] [right_gripper_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090672.857857537] [right_gripper_controller]: Accepted new action goal
+[move_group-5] [INFO] [1797090672.858354048] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: right_gripper_controller started execution
+[move_group-5] [INFO] [1797090672.858419589] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[gazebo-1] [INFO] [1797090673.180166697] [right_gripper_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090673.180350594] [left_gripper_controller]: Goal reached, success!
+[move_group-5] [INFO] [1797090673.208076114] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'left_gripper_controller' successfully finished
+[move_group-5] [INFO] [1797090673.209461923] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'right_gripper_controller' successfully finished
+[move_group-5] [INFO] [1797090673.221400425] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-5] [INFO] [1797090673.225625509] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[move_group-5] [INFO] [1797090673.559866531] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[move_group-5] [INFO] [1797090673.559999400] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090673.560044053] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090673.560050400] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090673.560066965] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [ERROR] [1797090673.560091818] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090673.560162142] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [ERROR] [1797090673.560175063] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [ERROR] [1797090673.560407661] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090673.560720937] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'left_arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090673.560971839] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090673.569381377] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090673.570351619] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090673.570700776] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090673.570749548] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-5] [INFO] [1797090673.595989462] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[move_group-5] [INFO] [1797090673.596239569] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090673.596291901] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090673.596301651] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090673.596323268] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [ERROR] [1797090673.596360176] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090673.596427130] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [ERROR] [1797090673.596445200] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [ERROR] [1797090673.596687949] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090673.597198867] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'right_arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090673.597471353] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090673.609570850] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090673.610409286] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090673.610755896] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090673.610806106] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[gazebo-1] [INFO] [1797090673.660560821] [left_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090673.660654809] [left_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090673.661269650] [right_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090673.661320680] [right_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090674.424965290] [right_arm_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090674.528418685] [left_arm_controller]: Goal reached, success!
+[move_group-5] [INFO] [1797090674.580989842] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[move_group-5] [INFO] [1797090674.581229890] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090674.581285879] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090674.581305682] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090674.581346952] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [ERROR] [1797090674.581398186] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090674.581646169] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [ERROR] [1797090674.581715809] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [ERROR] [1797090674.582030837] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090674.582821102] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'left_arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090674.583085498] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090674.605326602] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090674.607672841] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090674.608197509] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090674.608274635] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-5] [INFO] [1797090674.647862778] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[move_group-5] [INFO] [1797090674.648108871] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090674.648136726] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090674.648142537] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090674.648158851] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [ERROR] [1797090674.648213791] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090674.648270130] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [ERROR] [1797090674.648283777] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [ERROR] [1797090674.648506075] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090674.648788357] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'right_arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090674.648906898] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090674.660346799] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090674.661954292] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090674.662461098] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090674.662508499] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[gazebo-1] [INFO] [1797090674.717000502] [left_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090674.717198259] [left_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090674.720430713] [right_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090674.720528543] [right_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090676.150125856] [right_arm_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090676.606380411] [left_arm_controller]: Goal reached, success!
+[coordinator-8] [INFO] [1797090676.979334981] [dual_arm_coordinator]: [STATE] -> COMPLETED
+[coordinator-8] [INFO] [1797090676.980007754] [dual_arm_coordinator]: [STATE] -> IDLE
+[move_group-5] [WARN] [1797090677.728824680] [tf2_buffer]: Detected jump back in time. Clearing TF buffer.
+[gazebo-1] [INFO] [1797090677.733626059] [controller_manager.pal_statistics]: Async messages lost 0
+[gazebo-1] [INFO] [1797090677.733924061] [controller_manager.pal_statistics]: publish_async_failures_ 0
+[gazebo-1] [INFO] [1797090677.738051555] [controller_manager.pal_statistics]: Async messages lost 0
+[gazebo-1] [INFO] [1797090677.738177980] [controller_manager.pal_statistics]: publish_async_failures_ 0
+[gazebo-1] [INFO] [1797090677.941733780] [gz_ros_control]: [gz_ros2_control] Fixed joint ['world_to_left_base'] (Entity='108') is skipped.
+[gazebo-1] [INFO] [1797090677.941826258] [gz_ros_control]: [gz_ros2_control] Fixed joint ['world_to_right_base'] (Entity='115') is skipped.
+[gazebo-1] [INFO] [1797090677.942880980] [gz_ros_control]: Loading controller_manager
+[gazebo-1] [INFO] [1797090677.959499872] [controller_manager]: Using ROS clock for triggering controller manager cycles.
+[gazebo-1] [WARN] [1797090677.959586864] [controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[gazebo-1] [INFO] [1797090677.963176112] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[gazebo-1] [WARN] [1797090677.963263484] [gz_ros_control]: Waiting RM to load and initialize hardware...
+[gazebo-1] [INFO] [1797090678.128449765] [controller_manager]: Received robot description from topic.
+[gazebo-1] [INFO] [1797090678.128556325] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[gazebo-1] [INFO] [1797090678.130704679] [gz_ros_control]: The position_proportional_gain has been set to: 0.1
+[gazebo-1] [INFO] [1797090678.130769076] [gz_ros_control]: Loading joint: left_joint_1
+[gazebo-1] [INFO] [1797090678.130775477] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090678.130779487] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.130783377] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797090678.130791304] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090678.130796702] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090678.130799655] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.130902239] [gz_ros_control]: Loading joint: left_joint_2
+[gazebo-1] [INFO] [1797090678.130911241] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090678.130915487] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.130919862] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797090678.130923982] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090678.130926966] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090678.130930077] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.130937436] [gz_ros_control]: Loading joint: left_joint_3
+[gazebo-1] [INFO] [1797090678.130940486] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090678.130942985] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.130946450] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797090678.130949674] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090678.130952632] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090678.130955142] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.130961501] [gz_ros_control]: Loading joint: left_joint_4
+[gazebo-1] [INFO] [1797090678.130964381] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090678.130966894] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.130969678] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797090678.130972520] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090678.130975133] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090678.130977709] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.130984119] [gz_ros_control]: Loading joint: left_gripper_left_joint
+[gazebo-1] [INFO] [1797090678.130987467] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090678.130990227] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.130993756] [gz_ros_control]: 			 found initial value: 0.040000
+[gazebo-1] [INFO] [1797090678.130997419] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090678.131000093] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090678.131002509] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.131009648] [gz_ros_control]: Loading joint: left_gripper_right_joint
+[gazebo-1] [INFO] [1797090678.131012710] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090678.131015601] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.131018202] [gz_ros_control]: 			 found initial value: 0.040000
+[gazebo-1] [INFO] [1797090678.131021243] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090678.131046675] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090678.131049430] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.131055188] [gz_ros_control]: Loading joint: right_joint_1
+[gazebo-1] [INFO] [1797090678.131058383] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090678.131061010] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.131063860] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797090678.131067045] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090678.131069729] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090678.131072106] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.131077390] [gz_ros_control]: Loading joint: right_joint_2
+[gazebo-1] [INFO] [1797090678.131080590] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090678.131083311] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.131085713] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797090678.131088484] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090678.131091028] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090678.131093337] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.131098433] [gz_ros_control]: Loading joint: right_joint_3
+[gazebo-1] [INFO] [1797090678.131101228] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090678.131103642] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.131107872] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797090678.131110738] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090678.131113434] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090678.131116003] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.131121913] [gz_ros_control]: Loading joint: right_joint_4
+[gazebo-1] [INFO] [1797090678.131125021] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090678.131127866] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.131130845] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797090678.131134108] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090678.131136801] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090678.131139171] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.131144994] [gz_ros_control]: Loading joint: right_gripper_left_joint
+[gazebo-1] [INFO] [1797090678.131147740] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090678.131150351] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.131153072] [gz_ros_control]: 			 found initial value: 0.040000
+[gazebo-1] [INFO] [1797090678.131155992] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090678.131158651] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090678.131161151] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.131166268] [gz_ros_control]: Loading joint: right_gripper_right_joint
+[gazebo-1] [INFO] [1797090678.131169095] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797090678.131171625] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.131174116] [gz_ros_control]: 			 found initial value: 0.040000
+[gazebo-1] [INFO] [1797090678.131176988] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797090678.131179663] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797090678.131182126] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797090678.131311724] [controller_manager]: Initialize hardware 'DualArmSystem' 
+[gazebo-1] [WARN] [1797090678.131329734] [controller_manager.hardware_component.system.DualArmSystem]: Executor is not available during hardware component initialization for 'DualArmSystem'. Skipping node creation!
+[gazebo-1] [INFO] [1797090678.131387918] [controller_manager]: Successful initialization of hardware 'DualArmSystem'
+[gazebo-1] [INFO] [1797090678.131513214] [controller_manager]: Activating component 'DualArmSystem'.
+[gazebo-1] [INFO] [1797090678.131519219] [resource_manager]: 'configure' hardware 'DualArmSystem' 
+[gazebo-1] [INFO] [1797090678.131521652] [gz_ros_control]: System Successfully configured!
+[gazebo-1] [INFO] [1797090678.131526256] [resource_manager]: Successful 'configure' of hardware 'DualArmSystem'
+[gazebo-1] [INFO] [1797090678.131532380] [resource_manager]: 'activate' hardware 'DualArmSystem' 
+[gazebo-1] [INFO] [1797090678.131536311] [resource_manager]: Successful 'activate' of hardware 'DualArmSystem'
+[gazebo-1] [WARN] [1797090678.131582691] [controller_manager]: Component 'DualArmSystem' does not have read or write statistics initialized, skipping registration.
+[gazebo-1] [INFO] [1797090678.131594096] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[gazebo-1] [WARN] [1797090679.963859277] [gz_ros_control]:  Desired controller update period (0.01 s) is slower than the gazebo simulation period (0.002 s).
+[gazebo-1] [WARN] [1797090679.974814862] [controller_manager]: No clock received, using time argument instead! Check your node's clock configuration (use_sim_time parameter) and if a valid clock source is available
+[controller_watchdog.py-4] [INFO] [1797090681.393704294] [dual_arm_controller_watchdog]: Spawning/activating controllers: ['joint_state_broadcaster', 'left_arm_controller', 'left_gripper_controller', 'right_arm_controller', 'right_gripper_controller']
+[controller_watchdog.py-4] [INFO] [1797090683.300746848] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+[gazebo-1] [INFO] [1797090683.806936182] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[gazebo-1] [INFO] [1797090683.807041824] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[gazebo-1] [INFO] [1797090683.808296826] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file /home/sarath/dexterarm_project/install/dexterarm_control/share/dexterarm_control/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[controller_watchdog.py-4] [INFO] [1797090683.867589501] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[gazebo-1] [INFO] [1797090683.873004745] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[gazebo-1] [INFO] [1797090683.873284760] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[gazebo-1] [INFO] [1797090683.897472300] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[gazebo-1] [INFO] [1797090683.903401053] [controller_manager]: Successfully switched controllers!
+[robot_state_publisher-2] [WARN] [1797090683.915101097] [robot_state_publisher]: Moved backwards in time, re-publishing joint transforms!
+[controller_watchdog.py-4] [INFO] [1797090683.917262217] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[gazebo-1] [INFO] [1797090683.923995492] [controller_manager]: Loading controller : 'left_arm_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gazebo-1] [INFO] [1797090683.924109532] [controller_manager]: Loading controller 'left_arm_controller'
+[gazebo-1] [INFO] [1797090683.924952748] [controller_manager]: Controller 'left_arm_controller' node arguments: --ros-args --params-file /home/sarath/dexterarm_project/install/dexterarm_control/share/dexterarm_control/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[controller_watchdog.py-4] [INFO] [1797090683.985774935] [spawner_joint_state_broadcaster]: Loaded left_arm_controller
+[gazebo-1] [INFO] [1797090683.986459080] [controller_manager]: Configuring controller: 'left_arm_controller'
+[gazebo-1] [INFO] [1797090683.986853647] [left_arm_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gazebo-1] [INFO] [1797090683.986970732] [left_arm_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gazebo-1] [INFO] [1797090683.986994799] [left_arm_controller]: Using 'splines' interpolation method.
+[gazebo-1] [INFO] [1797090683.990434362] [left_arm_controller]: Action status changes will be monitored at 20.00 Hz.
+[gazebo-1] [INFO] [1797090684.008462075] [left_arm_controller]: Setting initial scaling factor to 1.000000
+[gazebo-1] [INFO] [1797090684.008550703] [left_arm_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gazebo-1] [INFO] [1797090684.025475376] [controller_manager]: Activating controllers: [ left_arm_controller ]
+[gazebo-1] [INFO] [1797090684.035515879] [controller_manager]: Successfully switched controllers!
+[controller_watchdog.py-4] [INFO] [1797090684.048243103] [spawner_joint_state_broadcaster]: Configured and activated left_arm_controller
+[gazebo-1] [INFO] [1797090684.051028395] [controller_manager]: Loading controller : 'left_gripper_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gazebo-1] [INFO] [1797090684.051151951] [controller_manager]: Loading controller 'left_gripper_controller'
+[gazebo-1] [INFO] [1797090684.052022870] [controller_manager]: Controller 'left_gripper_controller' node arguments: --ros-args --params-file /home/sarath/dexterarm_project/install/dexterarm_control/share/dexterarm_control/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[controller_watchdog.py-4] [INFO] [1797090684.134867896] [spawner_joint_state_broadcaster]: Loaded left_gripper_controller
+[gazebo-1] [INFO] [1797090684.135679074] [controller_manager]: Configuring controller: 'left_gripper_controller'
+[gazebo-1] [INFO] [1797090684.135908715] [left_gripper_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gazebo-1] [INFO] [1797090684.135969613] [left_gripper_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gazebo-1] [INFO] [1797090684.135991378] [left_gripper_controller]: Using 'splines' interpolation method.
+[gazebo-1] [INFO] [1797090684.140963419] [left_gripper_controller]: Action status changes will be monitored at 20.00 Hz.
+[gazebo-1] [INFO] [1797090684.172249131] [left_gripper_controller]: Setting initial scaling factor to 1.000000
+[gazebo-1] [INFO] [1797090684.172337149] [left_gripper_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gazebo-1] [INFO] [1797090684.179592981] [controller_manager]: Activating controllers: [ left_gripper_controller ]
+[gazebo-1] [INFO] [1797090684.187130679] [controller_manager]: Successfully switched controllers!
+[controller_watchdog.py-4] [INFO] [1797090684.199125006] [spawner_joint_state_broadcaster]: Configured and activated left_gripper_controller
+[gazebo-1] [INFO] [1797090684.202042168] [controller_manager]: Loading controller : 'right_arm_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gazebo-1] [INFO] [1797090684.202211807] [controller_manager]: Loading controller 'right_arm_controller'
+[gazebo-1] [INFO] [1797090684.202982762] [controller_manager]: Controller 'right_arm_controller' node arguments: --ros-args --params-file /home/sarath/dexterarm_project/install/dexterarm_control/share/dexterarm_control/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[controller_watchdog.py-4] [INFO] [1797090684.286371015] [spawner_joint_state_broadcaster]: Loaded right_arm_controller
+[gazebo-1] [INFO] [1797090684.287207565] [controller_manager]: Configuring controller: 'right_arm_controller'
+[gazebo-1] [INFO] [1797090684.287755855] [right_arm_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gazebo-1] [INFO] [1797090684.287948660] [right_arm_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gazebo-1] [INFO] [1797090684.287987088] [right_arm_controller]: Using 'splines' interpolation method.
+[gazebo-1] [INFO] [1797090684.292905554] [right_arm_controller]: Action status changes will be monitored at 20.00 Hz.
+[gazebo-1] [INFO] [1797090684.313185018] [right_arm_controller]: Setting initial scaling factor to 1.000000
+[gazebo-1] [INFO] [1797090684.314402381] [right_arm_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gazebo-1] [INFO] [1797090684.325997983] [controller_manager]: Activating controllers: [ right_arm_controller ]
+[gazebo-1] [INFO] [1797090684.333736959] [controller_manager]: Successfully switched controllers!
+[controller_watchdog.py-4] [INFO] [1797090684.346367410] [spawner_joint_state_broadcaster]: Configured and activated right_arm_controller
+[gazebo-1] [INFO] [1797090684.349001943] [controller_manager]: Loading controller : 'right_gripper_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gazebo-1] [INFO] [1797090684.349155441] [controller_manager]: Loading controller 'right_gripper_controller'
+[gazebo-1] [INFO] [1797090684.350999157] [controller_manager]: Controller 'right_gripper_controller' node arguments: --ros-args --params-file /home/sarath/dexterarm_project/install/dexterarm_control/share/dexterarm_control/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[controller_watchdog.py-4] [INFO] [1797090684.434204874] [spawner_joint_state_broadcaster]: Loaded right_gripper_controller
+[gazebo-1] [INFO] [1797090684.435003575] [controller_manager]: Configuring controller: 'right_gripper_controller'
+[gazebo-1] [INFO] [1797090684.435307112] [right_gripper_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gazebo-1] [INFO] [1797090684.435353730] [right_gripper_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gazebo-1] [INFO] [1797090684.435372263] [right_gripper_controller]: Using 'splines' interpolation method.
+[gazebo-1] [INFO] [1797090684.439968294] [right_gripper_controller]: Action status changes will be monitored at 20.00 Hz.
+[gazebo-1] [INFO] [1797090684.458696622] [right_gripper_controller]: Setting initial scaling factor to 1.000000
+[gazebo-1] [INFO] [1797090684.458824703] [right_gripper_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gazebo-1] [INFO] [1797090684.472992361] [controller_manager]: Activating controllers: [ right_gripper_controller ]
+[gazebo-1] [INFO] [1797090684.476817463] [controller_manager]: Successfully switched controllers!
+[controller_watchdog.py-4] [INFO] [1797090684.488493273] [spawner_joint_state_broadcaster]: Configured and activated right_gripper_controller
+[coordinator-8] [INFO] [1797090690.335795406] [dual_arm_coordinator]: [STATE] -> TARGET_RECEIVED
+[coordinator-8] [INFO] [1797090691.596297672] [dual_arm_coordinator]: Transporting box from (-0.220, -0.000) -> region_c (0.260, 0.100)
+[coordinator-8] [INFO] [1797090691.612994368] [dual_arm_coordinator]: [STATE] -> APPROACHING
+[move_group-5] [INFO] [1797090691.923385799] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-5] [INFO] [1797090691.924374579] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-5] [INFO] [1797090691.926507461] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-5] [WARN] [1797090691.926602058] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as start state in the motion planning request
+[move_group-5] [WARN] [1797090691.926631076] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-5] [INFO] [1797090691.926648073] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 2
+[move_group-5] [INFO] [1797090691.927019754] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090691.927131337] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090691.927147374] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090691.927174681] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [INFO] [1797090691.927220085] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [INFO] [1797090691.928153546] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'dual_gripper' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090691.928430737] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090691.947346094] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090691.947714191] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090691.947883300] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090691.947918709] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-5] [INFO] [1797090691.948146305] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090691.948224551] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090691.948407826] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-5] [INFO] [1797090691.955705678] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-5] [INFO] [1797090691.955891702] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090691.955949596] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090691.956262115] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to left_gripper_controller
+[gazebo-1] [INFO] [1797090691.957122291] [left_gripper_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090691.957276453] [left_gripper_controller]: Accepted new action goal
+[move_group-5] [INFO] [1797090691.957859201] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: left_gripper_controller started execution
+[move_group-5] [INFO] [1797090691.957976985] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[move_group-5] [INFO] [1797090691.958088895] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to right_gripper_controller
+[gazebo-1] [INFO] [1797090691.958474061] [right_gripper_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090691.958562466] [right_gripper_controller]: Accepted new action goal
+[move_group-5] [INFO] [1797090691.959175211] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: right_gripper_controller started execution
+[move_group-5] [INFO] [1797090691.959201552] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[gazebo-1] [INFO] [1797090692.223328667] [right_gripper_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090692.223531708] [left_gripper_controller]: Goal reached, success!
+[move_group-5] [INFO] [1797090692.260338857] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'left_gripper_controller' successfully finished
+[move_group-5] [INFO] [1797090692.266689036] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'right_gripper_controller' successfully finished
+[move_group-5] [INFO] [1797090692.274493449] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-5] [INFO] [1797090692.275927370] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[move_group-5] [INFO] [1797090692.313436170] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[move_group-5] [INFO] [1797090692.313815609] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090692.313929075] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090692.313959189] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090692.314033157] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [ERROR] [1797090692.314094456] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090692.314385668] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [ERROR] [1797090692.314457986] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [ERROR] [1797090692.314783353] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090692.315370334] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'left_arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090692.315682472] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090692.360001847] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090692.368693150] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090692.369841732] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090692.369994016] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-5] [INFO] [1797090692.390074252] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[move_group-5] [INFO] [1797090692.390402322] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090692.390559613] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090692.390601427] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090692.390657828] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [ERROR] [1797090692.390820113] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090692.391046329] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [ERROR] [1797090692.391110924] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [ERROR] [1797090692.391454342] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090692.392086466] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'right_arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090692.394999852] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090692.429212959] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090692.441593339] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090692.443307856] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090692.443644357] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[gazebo-1] [INFO] [1797090692.470467096] [left_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090692.470698878] [left_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090692.472034921] [right_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090692.472128766] [right_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090695.532567451] [right_arm_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090695.533161080] [left_arm_controller]: Goal reached, success!
+[move_group-5] [INFO] [1797090695.908918011] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[move_group-5] [INFO] [1797090695.909146282] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090695.909177537] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090695.909186354] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090695.909205777] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [ERROR] [1797090695.909273199] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090695.909372551] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [ERROR] [1797090695.909397499] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [ERROR] [1797090695.910058502] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090695.910734917] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'left_arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090695.910939791] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090695.940951771] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090695.944117823] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090695.944760116] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090695.944839372] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-5] [INFO] [1797090695.957417094] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[move_group-5] [INFO] [1797090695.957621286] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090695.957655606] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090695.957665137] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090695.957688290] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [ERROR] [1797090695.957825797] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090695.958235315] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [ERROR] [1797090695.958312357] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [ERROR] [1797090695.958602702] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090695.959270398] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'right_arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090695.959463140] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090695.972328137] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090695.973343001] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090695.973916115] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090695.974029723] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[gazebo-1] [INFO] [1797090695.981227431] [left_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090695.981314744] [left_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090695.981939498] [right_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090695.981991099] [right_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090697.047022247] [left_arm_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090697.058858223] [right_arm_controller]: Goal reached, success!
+[coordinator-8] [INFO] [1797090697.189662342] [dual_arm_coordinator]: [STATE] -> GRIPPING
+[move_group-5] [INFO] [1797090697.192103599] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-5] [INFO] [1797090697.192843110] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-5] [INFO] [1797090697.216665458] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-5] [WARN] [1797090697.217010535] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as start state in the motion planning request
+[move_group-5] [WARN] [1797090697.217105338] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-5] [INFO] [1797090697.217145871] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 2
+[move_group-5] [INFO] [1797090697.217648778] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090697.217771245] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090697.217801544] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090697.217875394] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [INFO] [1797090697.217944425] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [INFO] [1797090697.219028657] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'dual_gripper' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090697.219377934] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090697.250927662] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090697.251685257] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090697.251980025] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090697.252050466] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-5] [INFO] [1797090697.252394677] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090697.252464865] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090697.252633288] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-5] [INFO] [1797090697.265248428] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-5] [INFO] [1797090697.265589193] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090697.265708553] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090697.266107964] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to left_gripper_controller
+[gazebo-1] [INFO] [1797090697.268281076] [left_gripper_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090697.268421350] [left_gripper_controller]: Accepted new action goal
+[move_group-5] [INFO] [1797090697.269307099] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: left_gripper_controller started execution
+[move_group-5] [INFO] [1797090697.269389809] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[move_group-5] [INFO] [1797090697.269688705] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to right_gripper_controller
+[gazebo-1] [INFO] [1797090697.272684970] [right_gripper_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090697.273079963] [right_gripper_controller]: Accepted new action goal
+[move_group-5] [INFO] [1797090697.273705337] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: right_gripper_controller started execution
+[move_group-5] [INFO] [1797090697.273741296] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[gazebo-1] [INFO] [1797090697.748012504] [right_gripper_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090697.748167947] [left_gripper_controller]: Goal reached, success!
+[move_group-5] [INFO] [1797090697.771172217] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'left_gripper_controller' successfully finished
+[move_group-5] [INFO] [1797090697.775372720] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'right_gripper_controller' successfully finished
+[move_group-5] [INFO] [1797090697.782681463] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-5] [INFO] [1797090697.783748918] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[coordinator-8] [INFO] [1797090698.458984346] [dual_arm_coordinator]: [STATE] -> LIFTING
+[gazebo-1] [INFO] [1797090698.573279340] [left_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090698.573389786] [left_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090698.574465508] [right_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090698.574564538] [right_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090700.817748134] [right_arm_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090700.818201654] [left_arm_controller]: Goal reached, success!
+[coordinator-8] [INFO] [1797090701.183666143] [dual_arm_coordinator]: [STATE] -> TRANSPORTING
+[gazebo-1] [INFO] [1797090701.458445743] [left_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090701.458542944] [left_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090701.458990977] [right_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090701.459046359] [right_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090705.022460247] [right_arm_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090705.070709167] [left_arm_controller]: Goal reached, success!
+[coordinator-8] [INFO] [1797090705.209040058] [dual_arm_coordinator]: [STATE] -> PLACING
+[gazebo-1] [INFO] [1797090705.322914742] [left_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090705.323040382] [left_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090705.323857598] [right_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090705.323935727] [right_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090707.604175831] [right_arm_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090707.604601163] [left_arm_controller]: Goal reached, success!
+[coordinator-8] [INFO] [1797090707.932149705] [dual_arm_coordinator]: [STATE] -> RELEASING
+[move_group-5] [INFO] [1797090708.193061127] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-5] [INFO] [1797090708.194131069] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-5] [INFO] [1797090708.210451197] [move_group.moveit.moveit.ros.move_group.move_action]: Combined planning and execution request received for MoveGroup action. Forwarding to planning and execution pipeline.
+[move_group-5] [WARN] [1797090708.210684239] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as start state in the motion planning request
+[move_group-5] [WARN] [1797090708.210722809] [move_group.moveit.moveit.ros.move_group.capability]: Execution of motions should always start at the robot's current state. Ignoring the state supplied as difference in the planning scene diff
+[move_group-5] [INFO] [1797090708.210761072] [move_group.moveit.moveit.ros.plan_execution]: Planning attempt 1 of at most 2
+[move_group-5] [INFO] [1797090708.211201066] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090708.211408739] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090708.211445533] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090708.211543992] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [INFO] [1797090708.211582213] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [INFO] [1797090708.213669134] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'dual_gripper' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090708.214045140] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090708.238903230] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090708.239542035] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090708.239770480] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090708.239805605] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-5] [INFO] [1797090708.240123397] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090708.240233615] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090708.240428156] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[move_group-5] [INFO] [1797090708.242224893] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[move_group-5] [INFO] [1797090708.242371040] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090708.242408606] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 4 controllers in list
+[move_group-5] [INFO] [1797090708.243295939] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to left_gripper_controller
+[gazebo-1] [INFO] [1797090708.244275597] [left_gripper_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090708.244454767] [left_gripper_controller]: Accepted new action goal
+[move_group-5] [INFO] [1797090708.245031010] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: left_gripper_controller started execution
+[move_group-5] [INFO] [1797090708.245057866] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[move_group-5] [INFO] [1797090708.245276631] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to right_gripper_controller
+[gazebo-1] [INFO] [1797090708.246040230] [right_gripper_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090708.246186079] [right_gripper_controller]: Accepted new action goal
+[move_group-5] [INFO] [1797090708.247210745] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: right_gripper_controller started execution
+[move_group-5] [INFO] [1797090708.247243547] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[gazebo-1] [INFO] [1797090708.610301365] [right_gripper_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090708.610560093] [left_gripper_controller]: Goal reached, success!
+[move_group-5] [INFO] [1797090708.646084580] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'left_gripper_controller' successfully finished
+[move_group-5] [INFO] [1797090708.653761912] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'right_gripper_controller' successfully finished
+[move_group-5] [INFO] [1797090708.668029946] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[move_group-5] [INFO] [1797090708.672649045] [move_group.moveit.moveit.ros.move_group.move_action]: Solution was found and executed.
+[move_group-5] [INFO] [1797090709.055366350] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[move_group-5] [INFO] [1797090709.055645487] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090709.055735056] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090709.055745287] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090709.055766830] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [ERROR] [1797090709.055806507] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090709.055930384] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [ERROR] [1797090709.055953659] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [ERROR] [1797090709.056902184] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090709.057442829] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'left_arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090709.058176727] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090709.072784988] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090709.073653048] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090709.073917213] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090709.073951280] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-5] [INFO] [1797090709.077738436] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[move_group-5] [INFO] [1797090709.077982737] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090709.078045553] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090709.078065331] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090709.078109127] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [ERROR] [1797090709.078263727] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090709.078606659] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [ERROR] [1797090709.078658092] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [ERROR] [1797090709.078960109] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090709.079274424] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'right_arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090709.079510191] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090709.092831389] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090709.093713418] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090709.094121876] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090709.094180479] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[gazebo-1] [INFO] [1797090709.176578795] [left_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090709.176781514] [left_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090709.177591039] [right_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090709.177711482] [right_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090709.954707776] [left_arm_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090710.061902507] [right_arm_controller]: Goal reached, success!
+[move_group-5] [INFO] [1797090710.154634686] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[move_group-5] [INFO] [1797090710.154871020] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090710.154920756] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090710.154930792] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090710.154954066] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [ERROR] [1797090710.154983510] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090710.155135553] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [ERROR] [1797090710.155159382] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [ERROR] [1797090710.155346515] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090710.155689302] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'left_arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090710.155841955] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090710.164480767] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090710.166350552] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090710.166905475] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090710.167187950] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[move_group-5] [INFO] [1797090710.180435162] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[move_group-5] [INFO] [1797090710.180696173] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[move_group-5] [INFO] [1797090710.180753795] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[move_group-5] [WARN] [1797090710.180773122] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[move_group-5] [INFO] [1797090710.180814039] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[move_group-5] [ERROR] [1797090710.180870959] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090710.180969988] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[move_group-5] [ERROR] [1797090710.181002237] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [ERROR] [1797090710.181334440] [move_group.moveit.moveit.core.conversions]: Found empty JointState message
+[move_group-5] [INFO] [1797090710.181627904] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'right_arm' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-5] [INFO] [1797090710.181747667] [move_group]: Calling Planner 'OMPL'
+[move_group-5] [INFO] [1797090710.194026257] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[move_group-5] [INFO] [1797090710.197372056] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[move_group-5] [INFO] [1797090710.198069975] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[move_group-5] [WARN] [1797090710.198141023] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[gazebo-1] [INFO] [1797090710.238393961] [left_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090710.238542833] [left_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090710.239287882] [right_arm_controller]: Received new action goal
+[gazebo-1] [INFO] [1797090710.239357578] [right_arm_controller]: Accepted new action goal
+[gazebo-1] [INFO] [1797090711.714660422] [left_arm_controller]: Goal reached, success!
+[gazebo-1] [INFO] [1797090712.170721695] [right_arm_controller]: Goal reached, success!
+[coordinator-8] [INFO] [1797090713.894272183] [dual_arm_coordinator]: [STATE] -> COMPLETED
+[coordinator-8] [INFO] [1797090713.907526781] [dual_arm_coordinator]: [STATE] -> IDLE

@@ -1,0 +1,115 @@
+[INFO] [launch]: All log files can be found below /home/sarath/.ros/log/2026-12-12-12-14-12-409337-BOOK-6EIT66B9M4-13628
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [13636]
+[INFO] [robot_state_publisher-2]: process started with pid [13637]
+[INFO] [parameter_bridge-3]: process started with pid [13639]
+[robot_state_publisher-2] [INFO] [1797077653.400557669] [robot_state_publisher]: Robot initialized
+[gazebo-1] [INFO] [1797077654.051457775] [gz_ros_control]: [gz_ros2_control] Fixed joint ['world_to_left_base'] (Entity='92') is skipped.
+[gazebo-1] [INFO] [1797077654.051973843] [gz_ros_control]: [gz_ros2_control] Fixed joint ['world_to_right_base'] (Entity='99') is skipped.
+[gazebo-1] [INFO] [1797077654.053219404] [gz_ros_control]: Loading controller_manager
+[gazebo-1] [INFO] [1797077654.068295859] [controller_manager]: Using ROS clock for triggering controller manager cycles.
+[gazebo-1] [WARN] [1797077654.068373784] [controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[gazebo-1] [INFO] [1797077654.078533248] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[gazebo-1] [WARN] [1797077654.078641324] [gz_ros_control]: Waiting RM to load and initialize hardware...
+[gazebo-1] [INFO] [1797077654.229554875] [controller_manager]: Received robot description from topic.
+[gazebo-1] [INFO] [1797077654.229664269] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[gazebo-1] [INFO] [1797077654.235334375] [gz_ros_control]: The position_proportional_gain has been set to: 0.1
+[gazebo-1] [INFO] [1797077654.235422640] [gz_ros_control]: Loading joint: left_joint_1
+[gazebo-1] [INFO] [1797077654.235436160] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077654.235441856] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235497159] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797077654.235532586] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077654.235567079] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077654.235574633] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235595439] [gz_ros_control]: Loading joint: left_joint_2
+[gazebo-1] [INFO] [1797077654.235599592] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077654.235602342] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235605861] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797077654.235609533] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077654.235612020] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077654.235614248] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235621376] [gz_ros_control]: Loading joint: left_joint_3
+[gazebo-1] [INFO] [1797077654.235624075] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077654.235626676] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235629832] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797077654.235632505] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077654.235634909] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077654.235637259] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235643346] [gz_ros_control]: Loading joint: left_joint_4
+[gazebo-1] [INFO] [1797077654.235645886] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077654.235648327] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235650616] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797077654.235653156] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077654.235655544] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077654.235657889] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235663856] [gz_ros_control]: Loading joint: left_gripper_left_joint
+[gazebo-1] [INFO] [1797077654.235666882] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077654.235669344] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235672785] [gz_ros_control]: 			 found initial value: 0.040000
+[gazebo-1] [INFO] [1797077654.235676478] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077654.235678982] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077654.235681204] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235690744] [gz_ros_control]: Loading joint: left_gripper_right_joint
+[gazebo-1] [INFO] [1797077654.235693517] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077654.235696175] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235698427] [gz_ros_control]: 			 found initial value: 0.040000
+[gazebo-1] [INFO] [1797077654.235701065] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077654.235703384] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077654.235705579] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235711491] [gz_ros_control]: Loading joint: right_joint_1
+[gazebo-1] [INFO] [1797077654.235714276] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077654.235716541] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235718832] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797077654.235751283] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077654.235754061] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077654.235756231] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235762232] [gz_ros_control]: Loading joint: right_joint_2
+[gazebo-1] [INFO] [1797077654.235764927] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077654.235767297] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235769526] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797077654.235772187] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077654.235774530] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077654.235776704] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235782528] [gz_ros_control]: Loading joint: right_joint_3
+[gazebo-1] [INFO] [1797077654.235785083] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077654.235787487] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235791582] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797077654.235794303] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077654.235796681] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077654.235798899] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235829207] [gz_ros_control]: Loading joint: right_joint_4
+[gazebo-1] [INFO] [1797077654.235837090] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077654.235841621] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235845907] [gz_ros_control]: 			 found initial value: 0.000000
+[gazebo-1] [INFO] [1797077654.235850820] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077654.235854242] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077654.235857225] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235865892] [gz_ros_control]: Loading joint: right_gripper_left_joint
+[gazebo-1] [INFO] [1797077654.235869473] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077654.235872408] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235876609] [gz_ros_control]: 			 found initial value: 0.040000
+[gazebo-1] [INFO] [1797077654.235880138] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077654.235882846] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077654.235885170] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235890822] [gz_ros_control]: Loading joint: right_gripper_right_joint
+[gazebo-1] [INFO] [1797077654.235893521] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1797077654.235895816] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.235898166] [gz_ros_control]: 			 found initial value: 0.040000
+[gazebo-1] [INFO] [1797077654.235901025] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1797077654.235903493] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1797077654.235905661] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1797077654.236229991] [controller_manager]: Initialize hardware 'DualArmSystem' 
+[gazebo-1] [WARN] [1797077654.236289439] [controller_manager.hardware_component.system.DualArmSystem]: Executor is not available during hardware component initialization for 'DualArmSystem'. Skipping node creation!
+[gazebo-1] [INFO] [1797077654.236428155] [controller_manager]: Successful initialization of hardware 'DualArmSystem'
+[gazebo-1] [INFO] [1797077654.236736785] [controller_manager]: Activating component 'DualArmSystem'.
+[gazebo-1] [INFO] [1797077654.236767068] [resource_manager]: 'configure' hardware 'DualArmSystem' 
+[gazebo-1] [INFO] [1797077654.236784144] [gz_ros_control]: System Successfully configured!
+[gazebo-1] [INFO] [1797077654.236793283] [resource_manager]: Successful 'configure' of hardware 'DualArmSystem'
+[gazebo-1] [INFO] [1797077654.236830143] [resource_manager]: 'activate' hardware 'DualArmSystem' 
+[gazebo-1] [INFO] [1797077654.236859130] [resource_manager]: Successful 'activate' of hardware 'DualArmSystem'
+[gazebo-1] [WARN] [1797077654.236935115] [controller_manager]: Component 'DualArmSystem' does not have read or write statistics initialized, skipping registration.
+[gazebo-1] [INFO] [1797077654.236955693] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[parameter_bridge-3] [INFO] [1797077654.446452381] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797077654.448991338] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/sim_camera/image (gz.msgs.Image) -> /sim_camera/image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797077654.451468767] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/shared_box/pose (gz.msgs.Pose) -> /shared_box/pose (geometry_msgs/msg/PoseStamped)] (Lazy 0)
+[gazebo-1] [WARN] [1797077656.082815458] [gz_ros_control]:  Desired controller update period (0.01 s) is slower than the gazebo simulation period (0.002 s).
